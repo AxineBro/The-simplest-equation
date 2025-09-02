@@ -1,0 +1,37 @@
+# .gitignore для Visual Studio C++
+
+# Исключаем всё
+*
+
+# Но включаем нужные файлы
+!.gitignore
+!*.sln
+!*.vcxproj
+!*.vcxproj.filters
+!*.cpp
+!*.h
+!*.hpp
+
+# Исключаем служебные папки
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.aps
+*.pch
+*.vspscc
+*.vssscc
+*.sdf
+*.opensdf
+*.suo
+*.tlog
+*.lastbuildstate
+*.idb
+*.pdb
+*.ilk
+*.log
+*.obj
+*.exe
+*.lib
+*.dll
